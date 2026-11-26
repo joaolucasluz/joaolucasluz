@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Pôr do sol neon com grade em perspectiva">
+<defs>
+  <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0D0A1F"/><stop offset=".55" stop-color="#2A0F45"/><stop offset="1" stop-color="#5B1650"/>
+  </linearGradient>
+  <linearGradient id="sol" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFC15E"/><stop offset=".45" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FF2E88"/>
+  </linearGradient>
+  <linearGradient id="chao" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1A0B33"/><stop offset="1" stop-color="#0D0A1F"/>
+  </linearGradient>
+  <mask id="faixas">
+    <rect width="900" height="300" fill="#fff"/>
+    <rect x="0" y="128" width="900" height="3" fill="#000"/>
+    <rect x="0" y="142" width="900" height="5" fill="#000"/>
+    <rect x="0" y="156" width="900" height="7" fill="#000"/>
+    <rect x="0" y="170" width="900" height="9" fill="#000"/>
+    <rect x="0" y="183" width="900" height="11" fill="#000"/>
+  </mask>
+  <filter id="brilho" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <clipPath id="abaixo"><rect x="0" y="190" width="900" height="110"/></clipPath>
+  <style>
+    .h { stroke:#FF2E88; stroke-width:1.4; opacity:.85 }
+    .v { stroke:#22D3C5; stroke-width:1; opacity:.55 }
+    .estrela { fill:#fff; animation: pisca 3s ease-in-out infinite }
+    @keyframes pisca { 50% { opacity:.2 } }
+    .sol { animation: pulsa 6s ease-in-out infinite; transform-origin: 450.0px 190px }
+    @keyframes pulsa { 50% { transform: scale(1.025) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } animate { display:none } }
+  </style>
+</defs>
+<rect width="900" height="300" fill="url(#ceu)"/>
+<circle class="estrela" cx="336" cy="25" r="1.6" style="animation-delay:2.0s"/>
+<circle class="estrela" cx="79" cy="111" r="0.8" style="animation-delay:1.1s"/>
+<circle class="estrela" cx="64" cy="70" r="1" style="animation-delay:0.1s"/>
+<circle class="estrela" cx="569" cy="60" r="0.8" style="animation-delay:2.5s"/>
+<circle class="estrela" cx="131" cy="34" r="0.8" style="animation-delay:1.7s"/>
+<circle class="estrela" cx="411" cy="12" r="1" style="animation-delay:0.1s"/>
+<circle class="estrela" cx="884" cy="23" r="1.2" style="animation-delay:1.3s"/>
+<circle class="estrela" cx="558" cy="21" r="1.2" style="animation-delay:1.7s"/>
+<circle class="estrela" cx="703" cy="29" r="0.8" style="animation-delay:1.7s"/>
+<circle class="estrela" cx="659" cy="30" r="1.2" style="animation-delay:0.3s"/>
+<circle class="estrela" cx="734" cy="14" r="0.8" style="animation-delay:1.9s"/>
+<circle class="estrela" cx="259" cy="107" r="1" style="animation-delay:2.1s"/>
+<circle class="estrela" cx="254" cy="16" r="1.2" style="animation-delay:1.6s"/>
+<circle class="estrela" cx="79" cy="21" r="1.6" style="animation-delay:0.5s"/>
+<circle class="estrela" cx="355" cy="25" r="1.6" style="animation-delay:1.3s"/>
+<circle class="estrela" cx="689" cy="15" r="1.2" style="animation-delay:1.0s"/>
+<circle class="estrela" cx="363" cy="82" r="1.6" style="animation-delay:1.7s"/>
+<circle class="estrela" cx="472" cy="14" r="0.8" style="animation-delay:2.8s"/>
+<circle class="estrela" cx="723" cy="45" r="1.6" style="animation-delay:0.9s"/>
+<circle class="estrela" cx="510" cy="13" r="1" style="animation-delay:2.3s"/>
+<circle class="estrela" cx="137" cy="100" r="1" style="animation-delay:1.2s"/>
+<circle class="estrela" cx="513" cy="16" r="1" style="animation-delay:1.3s"/>
+<circle class="estrela" cx="567" cy="41" r="1" style="animation-delay:2.5s"/>
+<circle class="estrela" cx="889" cy="76" r="1.2" style="animation-delay:2.1s"/>
+<circle class="estrela" cx="159" cy="16" r="1" style="animation-delay:0.5s"/>
+<circle class="estrela" cx="679" cy="35" r="0.8" style="animation-delay:1.5s"/>
+<circle class="estrela" cx="608" cy="29" r="1.2" style="animation-delay:0.8s"/>
+<circle class="estrela" cx="154" cy="59" r="1.2" style="animation-delay:1.8s"/>
+<circle class="estrela" cx="331" cy="22" r="0.8" style="animation-delay:1.4s"/>
+<circle class="estrela" cx="803" cy="117" r="1.6" style="animation-delay:1.2s"/>
+<circle cx="450.0" cy="165" r="95" fill="#FF2E88" opacity=".45" filter="url(#brilho)"/>
+<g class="sol"><circle cx="450.0" cy="165" r="88" fill="url(#sol)" mask="url(#faixas)"/></g>
+<rect x="0" y="190" width="900" height="110" fill="url(#chao)"/>
+<g clip-path="url(#abaixo)">
+<line class="v" x1="366.0" y1="190" x2="-530.0" y2="300"/>
+<line class="v" x1="372.0" y1="190" x2="-460.0" y2="300"/>
+<line class="v" x1="378.0" y1="190" x2="-390.0" y2="300"/>
+<line class="v" x1="384.0" y1="190" x2="-320.0" y2="300"/>
+<line class="v" x1="390.0" y1="190" x2="-250.0" y2="300"/>
+<line class="v" x1="396.0" y1="190" x2="-180.0" y2="300"/>
+<line class="v" x1="402.0" y1="190" x2="-110.0" y2="300"/>
+<line class="v" x1="408.0" y1="190" x2="-40.0" y2="300"/>
+<line class="v" x1="414.0" y1="190" x2="30.0" y2="300"/>
+<line class="v" x1="420.0" y1="190" x2="100.0" y2="300"/>
+<line class="v" x1="426.0" y1="190" x2="170.0" y2="300"/>
+<line class="v" x1="432.0" y1="190" x2="240.0" y2="300"/>
+<line class="v" x1="438.0" y1="190" x2="310.0" y2="300"/>
+<line class="v" x1="444.0" y1="190" x2="380.0" y2="300"/>
+<line class="v" x1="450.0" y1="190" x2="450.0" y2="300"/>
+<line class="v" x1="456.0" y1="190" x2="520.0" y2="300"/>
+<line class="v" x1="462.0" y1="190" x2="590.0" y2="300"/>
+<line class="v" x1="468.0" y1="190" x2="660.0" y2="300"/>
+<line class="v" x1="474.0" y1="190" x2="730.0" y2="300"/>
+<line class="v" x1="480.0" y1="190" x2="800.0" y2="300"/>
+<line class="v" x1="486.0" y1="190" x2="870.0" y2="300"/>
+<line class="v" x1="492.0" y1="190" x2="940.0" y2="300"/>
+<line class="v" x1="498.0" y1="190" x2="1010.0" y2="300"/>
+<line class="v" x1="504.0" y1="190" x2="1080.0" y2="300"/>
+<line class="v" x1="510.0" y1="190" x2="1150.0" y2="300"/>
+<line class="v" x1="516.0" y1="190" x2="1220.0" y2="300"/>
+<line class="v" x1="522.0" y1="190" x2="1290.0" y2="300"/>
+<line class="v" x1="528.0" y1="190" x2="1360.0" y2="300"/>
+<line class="v" x1="534.0" y1="190" x2="1430.0" y2="300"/>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-0.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-0.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-1.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-1.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-1.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-1.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-2.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-2.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-3.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-3.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+<line class="h" x1="0" x2="900" y1="190" y2="190"><animate attributeName="y1" values="190;302" dur="4s" begin="-3.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/><animate attributeName="y2" values="190;302" dur="4s" begin="-3.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 0.9 0.6"/></line>
+</g>
+<line x1="0" x2="900" y1="190" y2="190" stroke="#FF8A3D" stroke-width="2"/>
+<g fill="#07050F"><path d="M65,300 Q80,195.0 95,90 L101,90 Q86,195.0 75,300 Z"/><path d="M98,90 Q65,60 32,96 Q65,68 98,94 Z"/><path d="M98,90 Q70,44 43,65 Q70,52 98,94 Z"/><path d="M98,90 Q90,42 82,60 Q90,50 98,94 Z"/><path d="M98,90 Q109,41 121,58 Q109,49 98,94 Z"/><path d="M98,90 Q129,46 159,69 Q129,54 98,94 Z"/><path d="M98,90 Q133,63 168,101 Q133,71 98,94 Z"/><path d="M98,90 Q127,77 155,130 Q127,85 98,94 Z"/><path d="M98,90 Q71,77 44,130 Q71,85 98,94 Z"/><path d="M145,300 Q160,225.0 175,150 L181,150 Q166,225.0 155,300 Z"/><path d="M178,150 Q145,120 112,156 Q145,128 178,154 Z"/><path d="M178,150 Q150,104 123,125 Q150,112 178,154 Z"/><path d="M178,150 Q170,102 162,120 Q170,110 178,154 Z"/><path d="M178,150 Q189,101 201,118 Q189,109 178,154 Z"/><path d="M178,150 Q209,106 239,129 Q209,114 178,154 Z"/><path d="M178,150 Q213,123 248,161 Q213,131 178,154 Z"/><path d="M178,150 Q207,137 235,190 Q207,145 178,154 Z"/><path d="M178,150 Q151,137 124,190 Q151,145 178,154 Z"/><path d="M825,300 Q820,200.0 799,100 L805,100 Q814,200.0 835,300 Z"/><path d="M802,100 Q769,70 736,106 Q769,78 802,104 Z"/><path d="M802,100 Q774,54 747,75 Q774,62 802,104 Z"/><path d="M802,100 Q794,52 786,70 Q794,60 802,104 Z"/><path d="M802,100 Q813,51 825,68 Q813,59 802,104 Z"/><path d="M802,100 Q833,56 863,79 Q833,64 802,104 Z"/><path d="M802,100 Q837,73 872,111 Q837,81 802,104 Z"/><path d="M802,100 Q831,87 859,140 Q831,95 802,104 Z"/><path d="M802,100 Q775,87 748,140 Q775,95 802,104 Z"/><path d="M755,300 Q750,232.5 729,165 L735,165 Q744,232.5 765,300 Z"/><path d="M732,165 Q699,135 666,171 Q699,143 732,169 Z"/><path d="M732,165 Q704,119 677,140 Q704,127 732,169 Z"/><path d="M732,165 Q724,117 716,135 Q724,125 732,169 Z"/><path d="M732,165 Q743,116 755,133 Q743,124 732,169 Z"/><path d="M732,165 Q763,121 793,144 Q763,129 732,169 Z"/><path d="M732,165 Q767,138 802,176 Q767,146 732,169 Z"/><path d="M732,165 Q761,152 789,205 Q761,160 732,169 Z"/><path d="M732,165 Q705,152 678,205 Q705,160 732,169 Z"/></g>
+</svg>

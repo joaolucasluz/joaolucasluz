@@ -1,0 +1,30 @@
+name: skyline
+
+# Desenha a skyline Vice City com as contribuições do último ano
+# e publica o SVG no branch "output" (o README aponta para lá).
+on:
+  schedule:
+    - cron: "0 9 * * *"   # todo dia, 06:00 de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/skyline.py", ".github/workflows/skyline.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  desenhar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/skyline.py --usuario "${{ github.repository_owner }}" --saida dist/skyline-vice.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
